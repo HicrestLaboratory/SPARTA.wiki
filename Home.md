@@ -3,7 +3,8 @@ Welcome to the SPARTA wiki!
 
 # SPARTA architecture notes
 
-## utility.c
+## Utility
+
 ### Input file
 Read
 * sorted edge list (SNAP style)
@@ -16,7 +17,7 @@ Read
 * boolean matrix = 0  
 Need to be revised... 
 
-## reordering  
+## Reordering  
 It reads env configuration and uses OpenMP to convert into VBR according to a specific algorithm. 
 Access to routine for computing statistics from CSR. 
 Optimized versions that use accelerators goes into a separate file e.g., reordering.cu 
@@ -36,13 +37,13 @@ a main for each architecture supported
 * Specialized multiplications (CUDA etc... or others ) 
 
 
-## benchmark
+## Benchmark
 similar to examples
 * Synthetic matrices 
 * Synthetic graphs 
 * Read files as implemented in examples 
 
-## applications 
+## Applications 
 * TC
 * DNN / GNN 
 
