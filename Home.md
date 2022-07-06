@@ -18,20 +18,22 @@ Read
 Need to be revised... 
 
 ## reordering.c # 
-It reads env configuration and use OpenMP to convert into VBR according to a specific algorithm. 
+It reads env configuration and uses OpenMP to convert into VBR according to a specific algorithm. 
 Access to routine for computing statistics from CSR. 
-### data-structure (CSR struct, algo,  pointer to VBR) 
+Optimized versions that use accelerators goes into a separate file e.g., reordering.cu 
+### reordering takes: CSR struct, algorithms (saad, SA-1 etc... ),  pointer to VBR
 return in VBR 
 * Variable block
 * Fixed block 
 
 ## examples: a main for each architecture supported
-(readfile - convert if any - multiply )  
-* CUDA 
-* GraphCore
-* IBM 
-* Intel
-* Others 
+(readfile - convert if any - multiply with proprietary libs that use tensor accelerators  
+* CUDA (cuBLAS - tensor cores)
+* GraphCore (poplib - IPUs)
+* IBM (? - ?)
+* Intel (MKL - ?)
+* ARM (? - ?)
+* Specialized multiplications (CUDA etc... or others ) 
 
 
 ## benchmark.c: similar to examples
@@ -39,5 +41,8 @@ return in VBR
 * Synthetic graphs 
 * Read files as implemented in examples 
 
+## applications 
+* TC
+* DNN / GNN 
 
 
