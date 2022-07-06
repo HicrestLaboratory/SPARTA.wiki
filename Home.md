@@ -6,11 +6,11 @@ Welcome to the SPARTA wiki!
 ## Utility
 
 ### Input file
-Read
+Read from file the following formats
 * sorted edge list (SNAP style)
 * mtx supported 
 * VBR 
-### CSR
+Output is a CSR. Features: 
 * from the input file to CSR;
 * our CSR stores the number of elements of i-row and not the position of the first element for the i-row; 
 * shape = 0 e.g., no symmetric squared matrix  
