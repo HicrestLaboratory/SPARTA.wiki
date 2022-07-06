@@ -19,6 +19,7 @@ Need to be revised...
 
 ## reordering.c # 
 It reads env configuration and use OpenMP to convert into VBR according to a specific algorithm. 
+Access to routine for computing statistics from CSR. 
 ### data-structure (CSR struct, algo,  pointer to VBR) 
 return in VBR 
 * Variable block
@@ -33,8 +34,10 @@ return in VBR
 * Others 
 
 
-## benchmark: similar to examples
-
+## benchmark.c: similar to examples
+* Synthetic matrices 
+* Synthetic graphs 
+* Read files as implemented in examples 
 
 
 
