@@ -9,7 +9,6 @@ Read
 * sorted edge list (SNAP style)
 * mtx supported 
 * VBR 
-
 ### CSR
 * from the input file to CSR;
 * our CSR stores the number of elements of i-row and not the position of the first element for the i-row; 
@@ -17,7 +16,7 @@ Read
 * boolean matrix = 0  
 Need to be revised... 
 
-## reordering.c # 
+## reordering  
 It reads env configuration and uses OpenMP to convert into VBR according to a specific algorithm. 
 Access to routine for computing statistics from CSR. 
 Optimized versions that use accelerators goes into a separate file e.g., reordering.cu 
@@ -26,7 +25,8 @@ return in VBR
 * Variable block
 * Fixed block 
 
-## examples: a main for each architecture supported
+## Examples
+a main for each architecture supported
 (readfile - convert if any - multiply with proprietary libs that use tensor accelerators  
 * CUDA (cuBLAS - tensor cores)
 * GraphCore (poplib - IPUs)
@@ -36,7 +36,8 @@ return in VBR
 * Specialized multiplications (CUDA etc... or others ) 
 
 
-## benchmark.c: similar to examples
+## benchmark
+similar to examples
 * Synthetic matrices 
 * Synthetic graphs 
 * Read files as implemented in examples 
