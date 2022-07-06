@@ -25,7 +25,7 @@ return in VBR
 * Variable block
 * Fixed block 
 
-## examples: main with main 
+## examples: a main for each architecture supported
 (readfile - convert if any - multiply )  
 * CUDA 
 * GraphCore
